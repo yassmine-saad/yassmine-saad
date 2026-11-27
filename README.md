@@ -69,10 +69,7 @@ Je maîtrise le développement de solutions intégrant Python, OpenCV, YOLO, Ten
 - Analyse de sensibilité et calibration pour des applications de réhabilitation
 - Documentation scientifique des résultats et conclusions
 
-## 🧩 Clubs & Engagements
-- 💼 **IEEE ENISo**
-- 🤖 **Club de Robotique ENISo** 
-- 💼 **Junior Enterprise ENISo** 
+
 
 ## 📫 Contact
 
